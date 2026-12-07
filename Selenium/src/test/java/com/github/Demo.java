@@ -14,6 +14,7 @@ public class Demo {
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(20));
 		//navigate to the application
 		driver.get("https://www.amazon.in");
+		// Learning Git Pull
 	}
 
 }
